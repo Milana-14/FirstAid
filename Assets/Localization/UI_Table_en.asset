@@ -205,6 +205,22 @@ MonoBehaviour:
     m_Localized: 'Diagnosis:'
     m_Metadata:
       m_Items: []
+  - m_Id: 27112381053927424
+    m_Localized: Handbook (J)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27113420062720000
+    m_Localized: Symptoms
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27113587696467968
+    m_Localized: Diagnoses
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27113595111997440
+    m_Localized: Tips
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds:

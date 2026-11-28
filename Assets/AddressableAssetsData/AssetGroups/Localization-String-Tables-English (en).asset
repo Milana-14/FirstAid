@@ -27,6 +27,12 @@ MonoBehaviour:
     m_SerializedLabels:
     - Locale-en
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 533bde76b5e67074abaa4a0e56027cae
+    m_Address: Handbook_Table_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 812198c8672afdf48a6abeed9fc05272
     m_Address: UI_Table_en
     m_ReadOnly: 1

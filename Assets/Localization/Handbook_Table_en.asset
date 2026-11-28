@@ -1,0 +1,1314 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Handbook_Table_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 48389d0775b490540af75b78e8e60943, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 8409717669888
+    m_Localized: 'INSTRUCTION: Do not change the Key column. Save as UTF-8. Put line
+      breaks inside quotes "..." or use \n. Keep placeholders like {0} unchanged.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409717669889
+    m_Localized: 'Possible in:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409717669890
+    m_Localized: When is it dangerous?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409717669891
+    m_Localized: How to help?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409717669892
+    m_Localized: 'Common symptoms:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409717669893
+    m_Localized: 'Action steps:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409717669894
+    m_Localized: 'What NOT to do:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409717669895
+    m_Localized: No results
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409717669896
+    m_Localized: Try another keyword.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409717669897
+    m_Localized: Severe hunger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409717669898
+    m_Localized: Sudden, intense hunger, often linked to low blood sugar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409717669899
+    m_Localized: If accompanied by tremor, sweating, weakness, or confusion.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058496
+    m_Localized: 1. Check consciousness and blood glucose.\n2. If conscious and able
+      to swallow, give fast-acting carbs (juice, glucose).
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058497
+    m_Localized: hunger sugar hypoglycemia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058498
+    m_Localized: Sweating
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058499
+    m_Localized: Increased sweating, often cold sweat during hypoglycemia or shock.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058500
+    m_Localized: With cold clammy sweat, paleness, rapid pulse, or dizziness.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058501
+    m_Localized: 1. Assess consciousness, breathing, and pulse.\n2. Keep the person
+      calm, loosen tight clothing, and monitor closely.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058502
+    m_Localized: sweat cold sweat shock sugar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058503
+    m_Localized: Tremor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058504
+    m_Localized: Involuntary rhythmic shaking, most often in the hands.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058505
+    m_Localized: If it appears suddenly with low glucose or worsening condition.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058506
+    m_Localized: 1. Check consciousness and glucose level.\n2. Help the person sit
+      safely to prevent falling.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058507
+    m_Localized: tremor shaking hands glucose
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058508
+    m_Localized: Excessive salivation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058509
+    m_Localized: Increased amount of saliva in the mouth.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058510
+    m_Localized: When swallowing is impaired or consciousness drops (choking/aspiration
+      risk).
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058511
+    m_Localized: 1. Check swallowing ability.\n2. If consciousness is reduced, turn
+      onto the side to prevent choking.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058512
+    m_Localized: salivation drooling swallowing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058513
+    m_Localized: Palpitations
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058514
+    m_Localized: Feeling of a strong, fast, or irregular heartbeat.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409730252800
+    m_Localized: With chest pain, shortness of breath, dizziness, or low blood pressure.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409730252801
+    m_Localized: 1. Have the person sit or lie down at rest.\n2. Check pulse, blood
+      pressure, and oxygen saturation.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409730252802
+    m_Localized: palpitations pulse tachycardia heart
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409730252803
+    m_Localized: Rapid weak pulse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409730252804
+    m_Localized: Fast pulse with weak volume, often accompanying low blood pressure.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409730252805
+    m_Localized: "Sign of possible shock or blood loss \u2014 requires urgent medical
+      care."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409730252806
+    m_Localized: 1. Call emergency services.\n2. Check for bleeding and monitor consciousness
+      and breathing.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409730252807
+    m_Localized: weak pulse rapid shock blood pressure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409730252808
+    m_Localized: Panic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409730252809
+    m_Localized: Sudden overwhelming fear and acute distress.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409730252810
+    m_Localized: With low oxygen saturation, severe pain, or labored breathing.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409730252811
+    m_Localized: 1. Speak calmly and clearly.\n2. Guide slow, steady breathing and
+      check vital signs.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409730252812
+    m_Localized: panic fear breathing oxygen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409730252813
+    m_Localized: Anxiety
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409730252814
+    m_Localized: Tension, worry, and a sense of unease.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409734447104
+    m_Localized: If escalating rapidly or combined with physical signs like breathlessness
+      or pain.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409734447105
+    m_Localized: 1. Reduce noise and stressors.\n2. Check the patient's condition
+      and reassure them.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409734447106
+    m_Localized: anxiety stress tension
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409734447107
+    m_Localized: Restlessness
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409734447108
+    m_Localized: Inability to stay still, frequent shifting.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409734447109
+    m_Localized: May be an early sign of hypoxia, pain, or shock.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409734447110
+    m_Localized: 1. Check oxygen, pain, and consciousness.\n2. Keep the area safe
+      and clear of hazards.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409734447111
+    m_Localized: restlessness agitation shock hypoxia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409734447112
+    m_Localized: Agitation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409734447113
+    m_Localized: Heightened motor and emotional excitability.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409734447114
+    m_Localized: With declining brain function or altered consciousness.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409734447115
+    m_Localized: 1. Ensure safety and avoid sudden movements.\n2. Check consciousness,
+      glucose, and vitals.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409734447116
+    m_Localized: agitation excitability behavior
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409734447117
+    m_Localized: Paleness
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409738641408
+    m_Localized: Paler-than-usual skin and mucous membranes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409738641409
+    m_Localized: With sudden paleness, cold sweat, weakness, or low blood pressure.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409738641410
+    m_Localized: 1. Check for bleeding, pulse, and blood pressure.\n2. Position appropriately
+      and monitor consciousness.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409738641411
+    m_Localized: pale paleness bleeding shock
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409738641412
+    m_Localized: Mydriasis
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409738641413
+    m_Localized: Enlarged pupil diameter.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409738641414
+    m_Localized: With altered consciousness, headache, or neurological signs.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409738641415
+    m_Localized: 1. Check pupil response and consciousness level.\n2. Seek medical
+      help if concerning signs are present.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409738641416
+    m_Localized: mydriasis dilated pupils eyes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409738641417
+    m_Localized: Nausea
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409738641418
+    m_Localized: Queasy feeling and urge to vomit.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409738641419
+    m_Localized: With low blood sugar, shock, or subsequent vomiting when consciousness
+      is reduced.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409738641420
+    m_Localized: 1. Provide fresh air and a basin if needed.\n2. Do not force food
+      or fluids if vomiting is likely.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409738641421
+    m_Localized: nausea sick stomach
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409738641422
+    m_Localized: Vomiting
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409738641423
+    m_Localized: Forceful expulsion of stomach contents.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835712
+    m_Localized: "With drowsiness, dizziness, or loss of consciousness \u2014 high
+      aspiration risk."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835713
+    m_Localized: 1. Turn the person onto their side to keep the airway clear.\n2.
+      Monitor breathing and consciousness.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835714
+    m_Localized: vomiting choking dehydration
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835715
+    m_Localized: Weakness
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835716
+    m_Localized: General loss of strength and stamina.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835717
+    m_Localized: If sudden, or accompanied by dizziness, paleness, or speech/movement
+      changes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835718
+    m_Localized: 1. Help the patient sit or lie down to prevent falls.\n2. Check
+      vital signs and overall condition.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835719
+    m_Localized: weakness fatigue faintness
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835720
+    m_Localized: Headache
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835721
+    m_Localized: Pain or pressure in the head region.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835722
+    m_Localized: If severe, sudden, or accompanied by blurred vision, nausea, or
+      vomiting.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835723
+    m_Localized: 1. Check other symptoms and consciousness level.\n2. Measure blood
+      pressure and glucose if available.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835724
+    m_Localized: headache head pressure sugar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835725
+    m_Localized: Dizziness
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835726
+    m_Localized: Feeling of unsteadiness, lightheadedness, or loss of balance.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835727
+    m_Localized: With low blood pressure, low oxygen, or risk of fainting and falling.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835728
+    m_Localized: 1. Help the person lie down or sit supported.\n2. Check blood pressure,
+      pulse, and oxygen saturation.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835729
+    m_Localized: dizziness lightheadedness blood pressure oxygen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835730
+    m_Localized: Drowsiness
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835731
+    m_Localized: Marked sleepiness and difficulty staying awake.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835732
+    m_Localized: May precede deeper impairment of consciousness.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409751224320
+    m_Localized: 1. Regularly check responsiveness and consciousness.\n2. Do not
+      leave unattended and assess vital signs.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409751224321
+    m_Localized: drowsiness sleepy consciousness
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409751224322
+    m_Localized: Paresthesia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409751224323
+    m_Localized: Pins-and-needles or tingling sensation on the skin.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409751224324
+    m_Localized: With dropping glucose or accompanying weakness and numbness.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409751224325
+    m_Localized: 1. Check glucose and neurological signs.\n2. Watch for changes in
+      condition.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409751224326
+    m_Localized: paresthesia tingling pins and needles
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409751224327
+    m_Localized: Numbness around mouth
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409751224328
+    m_Localized: Numbness around the lips, chin, or tongue.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409751224329
+    m_Localized: Often occurs with low blood sugar before more serious symptoms.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409751224330
+    m_Localized: 1. Check blood sugar and consciousness.\n2. Before giving anything
+      by mouth, verify safe swallowing.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409751224331
+    m_Localized: numbness mouth lips tongue sugar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409751224332
+    m_Localized: Blurred vision
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409751224333
+    m_Localized: Reduced sharpness and fogginess of vision.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409751224334
+    m_Localized: With dropping blood sugar or declining consciousness.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409751224335
+    m_Localized: 1. Check glucose and consciousness.\n2. Help the patient stay oriented
+      safely.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409751224336
+    m_Localized: blurred vision eyesight
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409751224337
+    m_Localized: Double vision
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409755418624
+    m_Localized: Seeing two images of a single object.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409755418625
+    m_Localized: With declining consciousness or other neurological changes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409755418626
+    m_Localized: 1. Assess consciousness and neurological signs.\n2. Seek medical
+      care if persistent or worsening.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409755418627
+    m_Localized: double vision diplopia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409755418628
+    m_Localized: Difficulty concentrating
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409755418629
+    m_Localized: Difficulty keeping attention on a task or conversation.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409755418630
+    m_Localized: With low blood sugar or impaired brain function.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409755418631
+    m_Localized: 1. Use short, clear instructions.\n2. Check glucose and overall
+      status.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409755418632
+    m_Localized: concentration attention focus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409755418633
+    m_Localized: Confusion
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409755418634
+    m_Localized: Unclear thinking and difficulty responding accurately.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409755418635
+    m_Localized: Important sign of altered consciousness, metabolic issue, or brain
+      problem.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409755418636
+    m_Localized: 1. Assess consciousness and vital signs.\n2. Do not leave alone
+      and seek medical help if worsening.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409755418637
+    m_Localized: confusion disorientation consciousness
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409755418638
+    m_Localized: Disorientation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409755418639
+    m_Localized: Loss of awareness of time, place, or situation.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409759612928
+    m_Localized: Indicates pronounced altered consciousness and requires close monitoring.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409759612929
+    m_Localized: 1. Calmly reorient where they are and what is happening.\n2. Check
+      vitals and seek medical care.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409759612930
+    m_Localized: disorientation time place
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409759612931
+    m_Localized: Slurred speech
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409759612932
+    m_Localized: Slurred, mumbled, or hard-to-understand speech.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409759612933
+    m_Localized: May indicate impaired cerebral blood flow (including stroke) or
+      dropping consciousness.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409759612934
+    m_Localized: 1. Immediately assess consciousness and call emergency care if stroke
+      is suspected.\n2. Monitor breathing and avoid fluids if choking risk exists.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409759612935
+    m_Localized: slurred speech stroke
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409759612936
+    m_Localized: Coordination problems
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409759612937
+    m_Localized: Unsteady movements, stumbling, or poor motor coordination.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409759612938
+    m_Localized: High risk of falls and injury or neurological impairment.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409759612939
+    m_Localized: 1. Keep the person safe from falling.\n2. Assess consciousness and
+      neurological signs.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409759612940
+    m_Localized: coordination balance movement
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409759612941
+    m_Localized: Apathy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409759612942
+    m_Localized: Lack of interest, drive, and emotional responsiveness.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409759612943
+    m_Localized: With reduced brain function, it can signal worsening status.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409759612944
+    m_Localized: 1. Closely monitor consciousness and responses.\n2. Check vital
+      signs.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409759612945
+    m_Localized: apathy indifference
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409763807232
+    m_Localized: Aggression
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409763807233
+    m_Localized: Irritability, hostility, or abrupt defensive behavior.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409763807234
+    m_Localized: Often arises with altered consciousness, hypoxia, or hypoglycemia.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409763807235
+    m_Localized: 1. Protect your own safety and maintain safe distance.\n2. Check
+      consciousness and glucose once safe.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409763807236
+    m_Localized: aggression hostility behavior
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409763807237
+    m_Localized: Reduced pain response
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409763807238
+    m_Localized: Weakened or absent reaction to a painful stimulus.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409763807239
+    m_Localized: "Sign of severe suppression of consciousness \u2014 emergency state."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409763807240
+    m_Localized: 1. Call emergency services immediately.\n2. Check breathing, pulse,
+      and airway patency.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409768001536
+    m_Localized: pain response consciousness
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409768001537
+    m_Localized: Reduced touch response
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409768001538
+    m_Localized: Weakened or absent reaction to touch.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409768001539
+    m_Localized: Associated with deep impairment of consciousness.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409768001540
+    m_Localized: 1. Assess consciousness, breathing, and circulation.\n2. Ensure
+      emergency medical care.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409768001541
+    m_Localized: touch sensitivity consciousness
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409768001542
+    m_Localized: Reduced temperature response
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409768001543
+    m_Localized: Weakened reaction to cold or heat.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409768001544
+    m_Localized: Sign of severe consciousness or thermoregulation impairment.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409768001545
+    m_Localized: 1. Check consciousness and breathing.\n2. Protect from hypothermia
+      or overheating and call for help.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409768001546
+    m_Localized: temperature cold heat consciousness
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409768001547
+    m_Localized: Loss of swallowing reflex
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409768001548
+    m_Localized: Inability or absence of the swallowing reflex.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409768001549
+    m_Localized: "Critical choking and aspiration risk \u2014 give NOTHING by mouth."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409768001550
+    m_Localized: 1. Place in recovery position and protect the airway.\n2. Call emergency
+      services immediately.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409768001551
+    m_Localized: swallowing reflex choking
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409768001552
+    m_Localized: Loss of speech
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409768001553
+    m_Localized: Person stops speaking or cannot form words.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195840
+    m_Localized: Critical sign of severe consciousness impairment or acute brain
+      event.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195841
+    m_Localized: 1. Assess consciousness, breathing, and pulse.\n2. Call emergency
+      services immediately.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195842
+    m_Localized: speech mute consciousness
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195843
+    m_Localized: Unresponsive
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195844
+    m_Localized: Does not respond to voice, touch, or external stimuli.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195845
+    m_Localized: "Critical state \u2014 check breathing immediately and call emergency
+      services."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195846
+    m_Localized: 1. Check responsiveness and breathing.\n2. Call emergency services
+      immediately and prepare for CPR if needed.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195847
+    m_Localized: unresponsive unconscious emergency
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195848
+    m_Localized: Stupor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195849
+    m_Localized: Deeply reduced responsiveness; reacts only to strong stimuli.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195850
+    m_Localized: "Severe consciousness impairment \u2014 requires urgent medical
+      care."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195851
+    m_Localized: 1. Call emergency services.\n2. Continuously monitor breathing and
+      airway patency.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195852
+    m_Localized: stupor consciousness
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195853
+    m_Localized: Muscle tone loss
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195854
+    m_Localized: Flaccid muscles and loss of postural tone.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195855
+    m_Localized: Associated with deep consciousness impairment and airway risk.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195856
+    m_Localized: 1. Maintain safe positioning and monitor breathing.\n2. Call emergency
+      services.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195857
+    m_Localized: muscle tone flaccid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195858
+    m_Localized: Low blood pressure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195859
+    m_Localized: Blood pressure is below normal range.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195860
+    m_Localized: Can cause dizziness, fainting, shock, and poor organ perfusion.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195861
+    m_Localized: 1. Place in an appropriate position and monitor consciousness.\n2.
+      Check pulse, breathing, and potential bleeding.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195862
+    m_Localized: low blood pressure hypotension
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195863
+    m_Localized: Slow breathing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195864
+    m_Localized: Breathing rate is below normal.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195865
+    m_Localized: "Threatens oxygen delivery \u2014 requires urgent assessment."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195866
+    m_Localized: 1. Check airway patency and breathing quality.\n2. Call emergency
+      services immediately.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195867
+    m_Localized: slow breathing bradypnea oxygen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390144
+    m_Localized: Left arm weakness
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390145
+    m_Localized: Reduced strength or difficulty moving the left arm.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390146
+    m_Localized: May indicate impaired cerebral blood flow or stroke.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390147
+    m_Localized: 1. Help the patient sit or lie down safely.\n2. Call emergency services
+      immediately if stroke is suspected.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390148
+    m_Localized: left arm weakness stroke
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390149
+    m_Localized: Pain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390150
+    m_Localized: Unpleasant sensory experience linked to tissue strain or injury.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390151
+    m_Localized: With severe or sudden pain, or pain in the chest, abdomen, or head.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390152
+    m_Localized: 1. Identify pain location and severity.\n2. Provide a comfortable
+      position and monitor vital signs.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390153
+    m_Localized: pain ache injury chest
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390154
+    m_Localized: Shortness of breath
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390155
+    m_Localized: Feeling of air hunger or labored breathing.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390156
+    m_Localized: "With low oxygen saturation, wheezing, pain, or panic \u2014 emergency
+      care."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390157
+    m_Localized: 1. Help the patient into the most comfortable breathing position.\n2.
+      Check oxygen saturation and call emergency services if worsening.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390158
+    m_Localized: shortness of breath dyspnea oxygen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390159
+    m_Localized: External bleeding
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390160
+    m_Localized: Blood loss through a visible wound on the skin or mucous membranes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390161
+    m_Localized: 1. Apply direct pressure to the wound.\n2. Use a sterile dressing
+      and watch for signs of shock.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390162
+    m_Localized: "Do not remove blood-soaked dressings \u2014 add new layers on top."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390163
+    m_Localized: bleeding wound blood dressing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584448
+    m_Localized: Hemothorax
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584449
+    m_Localized: Accumulation of blood in the pleural cavity, impairing breathing
+      and circulation.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584450
+    m_Localized: 1. Call emergency services immediately.\n2. Monitor breathing, oxygen
+      saturation, and blood pressure.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584451
+    m_Localized: Do not leave unattended and avoid sudden movements.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584452
+    m_Localized: hemothorax chest breathing blood
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584453
+    m_Localized: Intra-abdominal bleeding
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584454
+    m_Localized: Bleeding inside the abdominal cavity, often after trauma.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584455
+    m_Localized: '1. Call emergency services immediately.\n2. Watch for shock signs:
+      paleness, weak pulse, and falling blood pressure.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584456
+    m_Localized: Give nothing by mouth and do not press firmly on the abdomen.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584457
+    m_Localized: abdominal bleeding abdomen shock
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584458
+    m_Localized: Pericardial tamponade
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584459
+    m_Localized: Compression of the heart by fluid/blood in the pericardial sac,
+      restricting filling.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584460
+    m_Localized: 1. Call emergency services immediately.\n2. Monitor blood pressure,
+      pulse, breathing, and consciousness.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584461
+    m_Localized: Do not delay emergency medical transport.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584462
+    m_Localized: tamponade heart pericardium
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584463
+    m_Localized: Myocardial infarction
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584464
+    m_Localized: Impaired blood flow to a region of the heart muscle.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584465
+    m_Localized: 1. Call emergency services immediately.\n2. Keep at rest in a comfortable
+      position and monitor breathing and pulse.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584466
+    m_Localized: Do not let the patient walk or exert themselves.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584467
+    m_Localized: myocardial infarction heart chest pain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584468
+    m_Localized: Stroke
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584469
+    m_Localized: Acute disruption of blood flow to the brain.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778752
+    m_Localized: 1. Call emergency services immediately and note symptom onset time.\n2.
+      Monitor breathing and consciousness.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778753
+    m_Localized: Do not give food or drink if swallowing may be impaired.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778754
+    m_Localized: stroke brain speech arm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778755
+    m_Localized: Hypoglycemia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778756
+    m_Localized: Dangerously low blood glucose level.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778757
+    m_Localized: 1. Check blood glucose and consciousness.\n2. If conscious and able
+      to swallow, give fast-acting carbohydrates.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778758
+    m_Localized: Do not pour fluids into the mouth of an unconscious person or one
+      without a swallowing reflex.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778759
+    m_Localized: hypoglycemia low blood sugar glucose
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778760
+    m_Localized: Hyperglycemia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778761
+    m_Localized: Elevated blood glucose level.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778762
+    m_Localized: 1. Check blood glucose and assess general condition.\n2. Monitor
+      consciousness and seek medical care if worsening.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778763
+    m_Localized: Do not make unsupervised medication changes without a doctor.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778764
+    m_Localized: Fall
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778765
+    m_Localized: Fall with potential risk of injury, fractures, or internal trauma.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778766
+    m_Localized: 1. Assess consciousness, breathing, and visible injuries.\n2. Move
+      into a safe position only if safe to do so.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778767
+    m_Localized: Do not abruptly pull up someone with suspected head, spine, or limb
+      injury.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778768
+    m_Localized: fall injury trauma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778769
+    m_Localized: Anaphylaxis
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778770
+    m_Localized: Severe, life-threatening allergic reaction.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778771
+    m_Localized: 1. Call emergency services immediately.\n2. Monitor breathing, blood
+      pressure, and consciousness.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778772
+    m_Localized: Do not delay emergency services or leave the person alone.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973056
+    m_Localized: anaphylaxis allergy shock breathing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973057
+    m_Localized: Mild allergic reaction
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973058
+    m_Localized: Mild allergic reaction without signs of severe shock or airway compromise.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973059
+    m_Localized: 1. Stop contact with the suspected allergen.\n2. Watch for changes
+      in breathing and overall condition.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973060
+    m_Localized: "Do not ignore progression \u2014 treat breathing trouble or dizziness
+      as an emergency."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973061
+    m_Localized: allergy allergic reaction allergen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973062
+    m_Localized: Hypothermia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973063
+    m_Localized: Dangerously low core body temperature.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973064
+    m_Localized: 1. Move to a warm, dry place and remove wet clothing.\n2. Warm gradually
+      and call for help if severe.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973065
+    m_Localized: Do not rub skin vigorously or apply abrupt intense direct heat.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973066
+    m_Localized: hypothermia cold freezing temperature
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973067
+    m_Localized: Hyperthermia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973068
+    m_Localized: Dangerously elevated body temperature.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973069
+    m_Localized: 1. Move to a cool, ventilated area and loosen clothing.\n2. Cool
+      moderately and monitor consciousness.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973070
+    m_Localized: Do not use abrupt ice-cold shock cooling when consciousness is impaired.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973071
+    m_Localized: hyperthermia heat overheating temperature
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973072
+    m_Localized: Dehydration
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973073
+    m_Localized: Insufficient body fluids.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973074
+    m_Localized: 1. Assess condition and ability to drink.\n2. If conscious and not
+      vomiting, offer small sips of fluids.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973075
+    m_Localized: Do not force fluids on someone with impaired consciousness.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973076
+    m_Localized: dehydration fluids thirst
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973077
+    m_Localized: Checking patient state
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973078
+    m_Localized: I should check their condition first. Assess responsiveness, breathing,
+      and visible symptoms.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973079
+    m_Localized: check state assessment
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973080
+    m_Localized: Interaction
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973081
+    m_Localized: Press E to inspect.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409793167360
+    m_Localized: key inspect e
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409793167361
+    m_Localized: Observation and context
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409793167362
+    m_Localized: Oh... I know my grandma has diabetes, but what happened now? What
+      should I do?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409793167363
+    m_Localized: diabetes grandma hint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409793167364
+    m_Localized: Emergency call
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409793167365
+    m_Localized: "If there is no improvement or the condition worsens \u2014 call
+      emergency services immediately."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409793167366
+    m_Localized: emergency call ambulance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409793167367
+    m_Localized: Important note
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409793167368
+    m_Localized: Information in the handbook is for gameplay purposes and does not
+      replace professional medical advice.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409793167369
+    m_Localized: note medical advice
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

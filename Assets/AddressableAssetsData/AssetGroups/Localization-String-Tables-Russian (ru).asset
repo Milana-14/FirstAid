@@ -15,6 +15,12 @@ MonoBehaviour:
   m_GroupName: Localization-String-Tables-Russian (ru)
   m_GUID: 6bc45e5fa96880048b986156462366f1
   m_SerializeEntries:
+  - m_GUID: 1fd8bc14392f75d4081881e9634c44c4
+    m_Address: Handbook_Table_ru
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ru
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 566396e89e95ef349be8701b8fd03826
     m_Address: UI_Table_ru
     m_ReadOnly: 1

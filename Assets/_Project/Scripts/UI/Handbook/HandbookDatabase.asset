@@ -1,0 +1,547 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f78a835774640c141801f8fba932428f, type: 3}
+  m_Name: HandbookDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::HandbookDatabase
+  tableCollectionName: Handbook_Table
+  symptoms:
+  - symptom: 0
+    icon: {fileID: 1808866274, guid: f4f4e036a8afd8a40a2745f958b50414, type: 3}
+    urgency: 1
+    nameKey: symptom.Hunger.name
+    descriptionKey: symptom.Hunger.desc
+    whenDangerousKey: symptom.Hunger.danger
+    firstAidStepsKey: symptom.Hunger.aid
+    keywordsKey: symptom.Hunger.keywords
+    possibleDiagnoses: 
+  - symptom: 1
+    icon: {fileID: 1808866274, guid: f4f4e036a8afd8a40a2745f958b50414, type: 3}
+    urgency: 1
+    nameKey: symptom.Sweating.name
+    descriptionKey: symptom.Sweating.desc
+    whenDangerousKey: symptom.Sweating.danger
+    firstAidStepsKey: symptom.Sweating.aid
+    keywordsKey: symptom.Sweating.keywords
+    possibleDiagnoses: 
+  - symptom: 2
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.Tremor.name
+    descriptionKey: symptom.Tremor.desc
+    whenDangerousKey: symptom.Tremor.danger
+    firstAidStepsKey: symptom.Tremor.aid
+    keywordsKey: symptom.Tremor.keywords
+    possibleDiagnoses: 
+  - symptom: 3
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.Salivation.name
+    descriptionKey: symptom.Salivation.desc
+    whenDangerousKey: symptom.Salivation.danger
+    firstAidStepsKey: symptom.Salivation.aid
+    keywordsKey: symptom.Salivation.keywords
+    possibleDiagnoses: 
+  - symptom: 4
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.Palpitations.name
+    descriptionKey: symptom.Palpitations.desc
+    whenDangerousKey: symptom.Palpitations.danger
+    firstAidStepsKey: symptom.Palpitations.aid
+    keywordsKey: symptom.Palpitations.keywords
+    possibleDiagnoses: 
+  - symptom: 5
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.RapidWeakPulse.name
+    descriptionKey: symptom.RapidWeakPulse.desc
+    whenDangerousKey: symptom.RapidWeakPulse.danger
+    firstAidStepsKey: symptom.RapidWeakPulse.aid
+    keywordsKey: symptom.RapidWeakPulse.keywords
+    possibleDiagnoses: 
+  - symptom: 6
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.Panic.name
+    descriptionKey: symptom.Panic.desc
+    whenDangerousKey: symptom.Panic.danger
+    firstAidStepsKey: symptom.Panic.aid
+    keywordsKey: symptom.Panic.keywords
+    possibleDiagnoses: 
+  - symptom: 7
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.Anxiety.name
+    descriptionKey: symptom.Anxiety.desc
+    whenDangerousKey: symptom.Anxiety.danger
+    firstAidStepsKey: symptom.Anxiety.aid
+    keywordsKey: symptom.Anxiety.keywords
+    possibleDiagnoses: 
+  - symptom: 8
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.Restlessness.name
+    descriptionKey: symptom.Restlessness.desc
+    whenDangerousKey: symptom.Restlessness.danger
+    firstAidStepsKey: symptom.Restlessness.aid
+    keywordsKey: symptom.Restlessness.keywords
+    possibleDiagnoses: 
+  - symptom: 9
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.Agitation.name
+    descriptionKey: symptom.Agitation.desc
+    whenDangerousKey: symptom.Agitation.danger
+    firstAidStepsKey: symptom.Agitation.aid
+    keywordsKey: symptom.Agitation.keywords
+    possibleDiagnoses: 
+  - symptom: 10
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.Paleness.name
+    descriptionKey: symptom.Paleness.desc
+    whenDangerousKey: symptom.Paleness.danger
+    firstAidStepsKey: symptom.Paleness.aid
+    keywordsKey: symptom.Paleness.keywords
+    possibleDiagnoses: 
+  - symptom: 11
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.Mydriasis.name
+    descriptionKey: symptom.Mydriasis.desc
+    whenDangerousKey: symptom.Mydriasis.danger
+    firstAidStepsKey: symptom.Mydriasis.aid
+    keywordsKey: symptom.Mydriasis.keywords
+    possibleDiagnoses: 
+  - symptom: 12
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.Nausea.name
+    descriptionKey: symptom.Nausea.desc
+    whenDangerousKey: symptom.Nausea.danger
+    firstAidStepsKey: symptom.Nausea.aid
+    keywordsKey: symptom.Nausea.keywords
+    possibleDiagnoses: 
+  - symptom: 13
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.Vomiting.name
+    descriptionKey: symptom.Vomiting.desc
+    whenDangerousKey: symptom.Vomiting.danger
+    firstAidStepsKey: symptom.Vomiting.aid
+    keywordsKey: symptom.Vomiting.keywords
+    possibleDiagnoses: 
+  - symptom: 14
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.Weakness.name
+    descriptionKey: symptom.Weakness.desc
+    whenDangerousKey: symptom.Weakness.danger
+    firstAidStepsKey: symptom.Weakness.aid
+    keywordsKey: symptom.Weakness.keywords
+    possibleDiagnoses: 
+  - symptom: 15
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.Headache.name
+    descriptionKey: symptom.Headache.desc
+    whenDangerousKey: symptom.Headache.danger
+    firstAidStepsKey: symptom.Headache.aid
+    keywordsKey: symptom.Headache.keywords
+    possibleDiagnoses: 
+  - symptom: 16
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.Dizziness.name
+    descriptionKey: symptom.Dizziness.desc
+    whenDangerousKey: symptom.Dizziness.danger
+    firstAidStepsKey: symptom.Dizziness.aid
+    keywordsKey: symptom.Dizziness.keywords
+    possibleDiagnoses: 
+  - symptom: 17
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.Drowsiness.name
+    descriptionKey: symptom.Drowsiness.desc
+    whenDangerousKey: symptom.Drowsiness.danger
+    firstAidStepsKey: symptom.Drowsiness.aid
+    keywordsKey: symptom.Drowsiness.keywords
+    possibleDiagnoses: 
+  - symptom: 18
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.Paresthesia.name
+    descriptionKey: symptom.Paresthesia.desc
+    whenDangerousKey: symptom.Paresthesia.danger
+    firstAidStepsKey: symptom.Paresthesia.aid
+    keywordsKey: symptom.Paresthesia.keywords
+    possibleDiagnoses: 
+  - symptom: 19
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.NumbnessAroundMouth.name
+    descriptionKey: symptom.NumbnessAroundMouth.desc
+    whenDangerousKey: symptom.NumbnessAroundMouth.danger
+    firstAidStepsKey: symptom.NumbnessAroundMouth.aid
+    keywordsKey: symptom.NumbnessAroundMouth.keywords
+    possibleDiagnoses: 
+  - symptom: 20
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.BlurredVision.name
+    descriptionKey: symptom.BlurredVision.desc
+    whenDangerousKey: symptom.BlurredVision.danger
+    firstAidStepsKey: symptom.BlurredVision.aid
+    keywordsKey: symptom.BlurredVision.keywords
+    possibleDiagnoses: 
+  - symptom: 21
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.DoubleVision.name
+    descriptionKey: symptom.DoubleVision.desc
+    whenDangerousKey: symptom.DoubleVision.danger
+    firstAidStepsKey: symptom.DoubleVision.aid
+    keywordsKey: symptom.DoubleVision.keywords
+    possibleDiagnoses: 
+  - symptom: 22
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.DifficultyConcentrating.name
+    descriptionKey: symptom.DifficultyConcentrating.desc
+    whenDangerousKey: symptom.DifficultyConcentrating.danger
+    firstAidStepsKey: symptom.DifficultyConcentrating.aid
+    keywordsKey: symptom.DifficultyConcentrating.keywords
+    possibleDiagnoses: 
+  - symptom: 23
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.Confusion.name
+    descriptionKey: symptom.Confusion.desc
+    whenDangerousKey: symptom.Confusion.danger
+    firstAidStepsKey: symptom.Confusion.aid
+    keywordsKey: symptom.Confusion.keywords
+    possibleDiagnoses: 
+  - symptom: 24
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.Disorientation.name
+    descriptionKey: symptom.Disorientation.desc
+    whenDangerousKey: symptom.Disorientation.danger
+    firstAidStepsKey: symptom.Disorientation.aid
+    keywordsKey: symptom.Disorientation.keywords
+    possibleDiagnoses: 
+  - symptom: 25
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.SlurredSpeech.name
+    descriptionKey: symptom.SlurredSpeech.desc
+    whenDangerousKey: symptom.SlurredSpeech.danger
+    firstAidStepsKey: symptom.SlurredSpeech.aid
+    keywordsKey: symptom.SlurredSpeech.keywords
+    possibleDiagnoses: 
+  - symptom: 26
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.CoordinationProblems.name
+    descriptionKey: symptom.CoordinationProblems.desc
+    whenDangerousKey: symptom.CoordinationProblems.danger
+    firstAidStepsKey: symptom.CoordinationProblems.aid
+    keywordsKey: symptom.CoordinationProblems.keywords
+    possibleDiagnoses: 
+  - symptom: 27
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.Apathy.name
+    descriptionKey: symptom.Apathy.desc
+    whenDangerousKey: symptom.Apathy.danger
+    firstAidStepsKey: symptom.Apathy.aid
+    keywordsKey: symptom.Apathy.keywords
+    possibleDiagnoses: 
+  - symptom: 28
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.Aggression.name
+    descriptionKey: symptom.Aggression.desc
+    whenDangerousKey: symptom.Aggression.danger
+    firstAidStepsKey: symptom.Aggression.aid
+    keywordsKey: symptom.Aggression.keywords
+    possibleDiagnoses: 
+  - symptom: 29
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.ReducedPainResponse.name
+    descriptionKey: symptom.ReducedPainResponse.desc
+    whenDangerousKey: symptom.ReducedPainResponse.danger
+    firstAidStepsKey: symptom.ReducedPainResponse.aid
+    keywordsKey: symptom.ReducedPainResponse.keywords
+    possibleDiagnoses: 
+  - symptom: 30
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.ReducedTouchResponse.name
+    descriptionKey: symptom.ReducedTouchResponse.desc
+    whenDangerousKey: symptom.ReducedTouchResponse.danger
+    firstAidStepsKey: symptom.ReducedTouchResponse.aid
+    keywordsKey: symptom.ReducedTouchResponse.keywords
+    possibleDiagnoses: 
+  - symptom: 31
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.ReducedTemperatureResponse.name
+    descriptionKey: symptom.ReducedTemperatureResponse.desc
+    whenDangerousKey: symptom.ReducedTemperatureResponse.danger
+    firstAidStepsKey: symptom.ReducedTemperatureResponse.aid
+    keywordsKey: symptom.ReducedTemperatureResponse.keywords
+    possibleDiagnoses: 
+  - symptom: 32
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.LossOfSwallowingReflex.name
+    descriptionKey: symptom.LossOfSwallowingReflex.desc
+    whenDangerousKey: symptom.LossOfSwallowingReflex.danger
+    firstAidStepsKey: symptom.LossOfSwallowingReflex.aid
+    keywordsKey: symptom.LossOfSwallowingReflex.keywords
+    possibleDiagnoses: 
+  - symptom: 33
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.LossOfSpeech.name
+    descriptionKey: symptom.LossOfSpeech.desc
+    whenDangerousKey: symptom.LossOfSpeech.danger
+    firstAidStepsKey: symptom.LossOfSpeech.aid
+    keywordsKey: symptom.LossOfSpeech.keywords
+    possibleDiagnoses: 
+  - symptom: 34
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.Unresponsive.name
+    descriptionKey: symptom.Unresponsive.desc
+    whenDangerousKey: symptom.Unresponsive.danger
+    firstAidStepsKey: symptom.Unresponsive.aid
+    keywordsKey: symptom.Unresponsive.keywords
+    possibleDiagnoses: 
+  - symptom: 35
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.Stupor.name
+    descriptionKey: symptom.Stupor.desc
+    whenDangerousKey: symptom.Stupor.danger
+    firstAidStepsKey: symptom.Stupor.aid
+    keywordsKey: symptom.Stupor.keywords
+    possibleDiagnoses: 
+  - symptom: 36
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.MuscleToneLoss.name
+    descriptionKey: symptom.MuscleToneLoss.desc
+    whenDangerousKey: symptom.MuscleToneLoss.danger
+    firstAidStepsKey: symptom.MuscleToneLoss.aid
+    keywordsKey: symptom.MuscleToneLoss.keywords
+    possibleDiagnoses: 
+  - symptom: 37
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.LowBloodPressure.name
+    descriptionKey: symptom.LowBloodPressure.desc
+    whenDangerousKey: symptom.LowBloodPressure.danger
+    firstAidStepsKey: symptom.LowBloodPressure.aid
+    keywordsKey: symptom.LowBloodPressure.keywords
+    possibleDiagnoses: 
+  - symptom: 38
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.SlowBreathing.name
+    descriptionKey: symptom.SlowBreathing.desc
+    whenDangerousKey: symptom.SlowBreathing.danger
+    firstAidStepsKey: symptom.SlowBreathing.aid
+    keywordsKey: symptom.SlowBreathing.keywords
+    possibleDiagnoses: 
+  - symptom: 39
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.LeftArmWeakness.name
+    descriptionKey: symptom.LeftArmWeakness.desc
+    whenDangerousKey: symptom.LeftArmWeakness.danger
+    firstAidStepsKey: symptom.LeftArmWeakness.aid
+    keywordsKey: symptom.LeftArmWeakness.keywords
+    possibleDiagnoses: 
+  - symptom: 40
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.Pain.name
+    descriptionKey: symptom.Pain.desc
+    whenDangerousKey: symptom.Pain.danger
+    firstAidStepsKey: symptom.Pain.aid
+    keywordsKey: symptom.Pain.keywords
+    possibleDiagnoses: 
+  - symptom: 41
+    icon: {fileID: 0}
+    urgency: 1
+    nameKey: symptom.ShortnessOfBreath.name
+    descriptionKey: symptom.ShortnessOfBreath.desc
+    whenDangerousKey: symptom.ShortnessOfBreath.danger
+    firstAidStepsKey: symptom.ShortnessOfBreath.aid
+    keywordsKey: symptom.ShortnessOfBreath.keywords
+    possibleDiagnoses: 
+  diagnoses:
+  - diagnosis: 0
+    icon: {fileID: 0}
+    urgency: 2
+    nameKey: diagnosis.ExternalBleeding.name
+    summaryKey: diagnosis.ExternalBleeding.summary
+    stepsKey: diagnosis.ExternalBleeding.steps
+    doNotDoKey: diagnosis.ExternalBleeding.donot
+    keywordsKey: diagnosis.ExternalBleeding.keywords
+    commonSymptoms: 
+  - diagnosis: 1
+    icon: {fileID: 0}
+    urgency: 2
+    nameKey: diagnosis.Hemothorax.name
+    summaryKey: diagnosis.Hemothorax.summary
+    stepsKey: diagnosis.Hemothorax.steps
+    doNotDoKey: diagnosis.Hemothorax.donot
+    keywordsKey: diagnosis.Hemothorax.keywords
+    commonSymptoms: 
+  - diagnosis: 2
+    icon: {fileID: 0}
+    urgency: 2
+    nameKey: diagnosis.IntraAbdominalBleeding.name
+    summaryKey: diagnosis.IntraAbdominalBleeding.summary
+    stepsKey: diagnosis.IntraAbdominalBleeding.steps
+    doNotDoKey: diagnosis.IntraAbdominalBleeding.donot
+    keywordsKey: diagnosis.IntraAbdominalBleeding.keywords
+    commonSymptoms: 
+  - diagnosis: 3
+    icon: {fileID: 0}
+    urgency: 2
+    nameKey: diagnosis.PericardialTamponade.name
+    summaryKey: diagnosis.PericardialTamponade.summary
+    stepsKey: diagnosis.PericardialTamponade.steps
+    doNotDoKey: diagnosis.PericardialTamponade.donot
+    keywordsKey: diagnosis.PericardialTamponade.keywords
+    commonSymptoms: 
+  - diagnosis: 4
+    icon: {fileID: 0}
+    urgency: 2
+    nameKey: diagnosis.MyocardialInfarction.name
+    summaryKey: diagnosis.MyocardialInfarction.summary
+    stepsKey: diagnosis.MyocardialInfarction.steps
+    doNotDoKey: diagnosis.MyocardialInfarction.donot
+    keywordsKey: diagnosis.MyocardialInfarction.keywords
+    commonSymptoms: 
+  - diagnosis: 5
+    icon: {fileID: 0}
+    urgency: 2
+    nameKey: diagnosis.Stroke.name
+    summaryKey: diagnosis.Stroke.summary
+    stepsKey: diagnosis.Stroke.steps
+    doNotDoKey: diagnosis.Stroke.donot
+    keywordsKey: diagnosis.Stroke.keywords
+    commonSymptoms: 
+  - diagnosis: 6
+    icon: {fileID: 0}
+    urgency: 2
+    nameKey: diagnosis.Hypoglycemia.name
+    summaryKey: diagnosis.Hypoglycemia.summary
+    stepsKey: diagnosis.Hypoglycemia.steps
+    doNotDoKey: diagnosis.Hypoglycemia.donot
+    keywordsKey: diagnosis.Hypoglycemia.keywords
+    commonSymptoms: 
+  - diagnosis: 7
+    icon: {fileID: 0}
+    urgency: 2
+    nameKey: diagnosis.Hyperglycemia.name
+    summaryKey: diagnosis.Hyperglycemia.summary
+    stepsKey: diagnosis.Hyperglycemia.steps
+    doNotDoKey: diagnosis.Hyperglycemia.donot
+    keywordsKey: diagnosis.Hyperglycemia.keywords
+    commonSymptoms: 
+  - diagnosis: 8
+    icon: {fileID: 0}
+    urgency: 2
+    nameKey: diagnosis.Fall.name
+    summaryKey: diagnosis.Fall.summary
+    stepsKey: diagnosis.Fall.steps
+    doNotDoKey: diagnosis.Fall.donot
+    keywordsKey: diagnosis.Fall.keywords
+    commonSymptoms: 
+  - diagnosis: 9
+    icon: {fileID: 0}
+    urgency: 2
+    nameKey: diagnosis.Anaphylaxis.name
+    summaryKey: diagnosis.Anaphylaxis.summary
+    stepsKey: diagnosis.Anaphylaxis.steps
+    doNotDoKey: diagnosis.Anaphylaxis.donot
+    keywordsKey: diagnosis.Anaphylaxis.keywords
+    commonSymptoms: 
+  - diagnosis: 10
+    icon: {fileID: 0}
+    urgency: 2
+    nameKey: diagnosis.MildAllergicReaction.name
+    summaryKey: diagnosis.MildAllergicReaction.summary
+    stepsKey: diagnosis.MildAllergicReaction.steps
+    doNotDoKey: diagnosis.MildAllergicReaction.donot
+    keywordsKey: diagnosis.MildAllergicReaction.keywords
+    commonSymptoms: 
+  - diagnosis: 11
+    icon: {fileID: 0}
+    urgency: 2
+    nameKey: diagnosis.Hypothermia.name
+    summaryKey: diagnosis.Hypothermia.summary
+    stepsKey: diagnosis.Hypothermia.steps
+    doNotDoKey: diagnosis.Hypothermia.donot
+    keywordsKey: diagnosis.Hypothermia.keywords
+    commonSymptoms: 
+  - diagnosis: 12
+    icon: {fileID: 0}
+    urgency: 2
+    nameKey: diagnosis.Hyperthermia.name
+    summaryKey: diagnosis.Hyperthermia.summary
+    stepsKey: diagnosis.Hyperthermia.steps
+    doNotDoKey: diagnosis.Hyperthermia.donot
+    keywordsKey: diagnosis.Hyperthermia.keywords
+    commonSymptoms: 
+  - diagnosis: 13
+    icon: {fileID: 0}
+    urgency: 2
+    nameKey: diagnosis.Dehydration.name
+    summaryKey: diagnosis.Dehydration.summary
+    stepsKey: diagnosis.Dehydration.steps
+    doNotDoKey: diagnosis.Dehydration.donot
+    keywordsKey: diagnosis.Dehydration.keywords
+    commonSymptoms: 
+  actionsAndTips:
+  - id: check_state
+    icon: {fileID: 0}
+    titleKey: tip.check_state.title
+    bodyKey: tip.check_state.body
+    keywordsKey: tip.check_state.keywords
+  - id: press_inspect
+    icon: {fileID: 0}
+    titleKey: tip.press_inspect.title
+    bodyKey: tip.press_inspect.body
+    keywordsKey: tip.press_inspect.keywords
+  - id: grandma_diabetes_hint
+    icon: {fileID: 0}
+    titleKey: tip.grandma_diabetes_hint.title
+    bodyKey: tip.grandma_diabetes_hint.body
+    keywordsKey: tip.grandma_diabetes_hint.keywords
+  - id: call_emergency
+    icon: {fileID: 0}
+    titleKey: tip.call_emergency.title
+    bodyKey: tip.call_emergency.body
+    keywordsKey: tip.call_emergency.keywords
+  - id: disclaimer
+    icon: {fileID: 0}
+    titleKey: tip.disclaimer.title
+    bodyKey: tip.disclaimer.body
+    keywordsKey: tip.disclaimer.keywords

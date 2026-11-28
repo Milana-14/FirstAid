@@ -1,0 +1,1240 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: Handbook_Table Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: Handbook_Table
+  m_TableCollectionNameGuidString: 48389d0775b490540af75b78e8e60943
+  m_Entries:
+  - m_Id: 8409717669888
+    m_Key: meta.import_guide
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409717669889
+    m_Key: ui.handbook.possible_diagnoses
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409717669890
+    m_Key: ui.handbook.when_dangerous
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409717669891
+    m_Key: ui.handbook.how_to_help
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409717669892
+    m_Key: ui.handbook.common_symptoms
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409717669893
+    m_Key: ui.handbook.action_steps
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409717669894
+    m_Key: ui.handbook.do_not_do
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409717669895
+    m_Key: ui.handbook.no_results_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409717669896
+    m_Key: ui.handbook.no_results_body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409717669897
+    m_Key: symptom.Hunger.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409717669898
+    m_Key: symptom.Hunger.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409717669899
+    m_Key: symptom.Hunger.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058496
+    m_Key: symptom.Hunger.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058497
+    m_Key: symptom.Hunger.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058498
+    m_Key: symptom.Sweating.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058499
+    m_Key: symptom.Sweating.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058500
+    m_Key: symptom.Sweating.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058501
+    m_Key: symptom.Sweating.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058502
+    m_Key: symptom.Sweating.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058503
+    m_Key: symptom.Tremor.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058504
+    m_Key: symptom.Tremor.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058505
+    m_Key: symptom.Tremor.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058506
+    m_Key: symptom.Tremor.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058507
+    m_Key: symptom.Tremor.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058508
+    m_Key: symptom.Salivation.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058509
+    m_Key: symptom.Salivation.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058510
+    m_Key: symptom.Salivation.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058511
+    m_Key: symptom.Salivation.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058512
+    m_Key: symptom.Salivation.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058513
+    m_Key: symptom.Palpitations.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409726058514
+    m_Key: symptom.Palpitations.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409730252800
+    m_Key: symptom.Palpitations.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409730252801
+    m_Key: symptom.Palpitations.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409730252802
+    m_Key: symptom.Palpitations.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409730252803
+    m_Key: symptom.RapidWeakPulse.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409730252804
+    m_Key: symptom.RapidWeakPulse.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409730252805
+    m_Key: symptom.RapidWeakPulse.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409730252806
+    m_Key: symptom.RapidWeakPulse.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409730252807
+    m_Key: symptom.RapidWeakPulse.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409730252808
+    m_Key: symptom.Panic.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409730252809
+    m_Key: symptom.Panic.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409730252810
+    m_Key: symptom.Panic.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409730252811
+    m_Key: symptom.Panic.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409730252812
+    m_Key: symptom.Panic.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409730252813
+    m_Key: symptom.Anxiety.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409730252814
+    m_Key: symptom.Anxiety.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409734447104
+    m_Key: symptom.Anxiety.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409734447105
+    m_Key: symptom.Anxiety.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409734447106
+    m_Key: symptom.Anxiety.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409734447107
+    m_Key: symptom.Restlessness.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409734447108
+    m_Key: symptom.Restlessness.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409734447109
+    m_Key: symptom.Restlessness.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409734447110
+    m_Key: symptom.Restlessness.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409734447111
+    m_Key: symptom.Restlessness.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409734447112
+    m_Key: symptom.Agitation.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409734447113
+    m_Key: symptom.Agitation.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409734447114
+    m_Key: symptom.Agitation.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409734447115
+    m_Key: symptom.Agitation.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409734447116
+    m_Key: symptom.Agitation.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409734447117
+    m_Key: symptom.Paleness.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409738641408
+    m_Key: symptom.Paleness.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409738641409
+    m_Key: symptom.Paleness.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409738641410
+    m_Key: symptom.Paleness.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409738641411
+    m_Key: symptom.Paleness.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409738641412
+    m_Key: symptom.Mydriasis.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409738641413
+    m_Key: symptom.Mydriasis.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409738641414
+    m_Key: symptom.Mydriasis.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409738641415
+    m_Key: symptom.Mydriasis.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409738641416
+    m_Key: symptom.Mydriasis.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409738641417
+    m_Key: symptom.Nausea.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409738641418
+    m_Key: symptom.Nausea.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409738641419
+    m_Key: symptom.Nausea.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409738641420
+    m_Key: symptom.Nausea.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409738641421
+    m_Key: symptom.Nausea.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409738641422
+    m_Key: symptom.Vomiting.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409738641423
+    m_Key: symptom.Vomiting.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835712
+    m_Key: symptom.Vomiting.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835713
+    m_Key: symptom.Vomiting.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835714
+    m_Key: symptom.Vomiting.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835715
+    m_Key: symptom.Weakness.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835716
+    m_Key: symptom.Weakness.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835717
+    m_Key: symptom.Weakness.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835718
+    m_Key: symptom.Weakness.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835719
+    m_Key: symptom.Weakness.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835720
+    m_Key: symptom.Headache.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835721
+    m_Key: symptom.Headache.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835722
+    m_Key: symptom.Headache.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835723
+    m_Key: symptom.Headache.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835724
+    m_Key: symptom.Headache.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835725
+    m_Key: symptom.Dizziness.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835726
+    m_Key: symptom.Dizziness.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835727
+    m_Key: symptom.Dizziness.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835728
+    m_Key: symptom.Dizziness.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835729
+    m_Key: symptom.Dizziness.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835730
+    m_Key: symptom.Drowsiness.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835731
+    m_Key: symptom.Drowsiness.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409742835732
+    m_Key: symptom.Drowsiness.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409751224320
+    m_Key: symptom.Drowsiness.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409751224321
+    m_Key: symptom.Drowsiness.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409751224322
+    m_Key: symptom.Paresthesia.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409751224323
+    m_Key: symptom.Paresthesia.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409751224324
+    m_Key: symptom.Paresthesia.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409751224325
+    m_Key: symptom.Paresthesia.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409751224326
+    m_Key: symptom.Paresthesia.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409751224327
+    m_Key: symptom.NumbnessAroundMouth.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409751224328
+    m_Key: symptom.NumbnessAroundMouth.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409751224329
+    m_Key: symptom.NumbnessAroundMouth.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409751224330
+    m_Key: symptom.NumbnessAroundMouth.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409751224331
+    m_Key: symptom.NumbnessAroundMouth.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409751224332
+    m_Key: symptom.BlurredVision.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409751224333
+    m_Key: symptom.BlurredVision.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409751224334
+    m_Key: symptom.BlurredVision.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409751224335
+    m_Key: symptom.BlurredVision.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409751224336
+    m_Key: symptom.BlurredVision.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409751224337
+    m_Key: symptom.DoubleVision.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409755418624
+    m_Key: symptom.DoubleVision.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409755418625
+    m_Key: symptom.DoubleVision.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409755418626
+    m_Key: symptom.DoubleVision.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409755418627
+    m_Key: symptom.DoubleVision.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409755418628
+    m_Key: symptom.DifficultyConcentrating.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409755418629
+    m_Key: symptom.DifficultyConcentrating.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409755418630
+    m_Key: symptom.DifficultyConcentrating.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409755418631
+    m_Key: symptom.DifficultyConcentrating.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409755418632
+    m_Key: symptom.DifficultyConcentrating.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409755418633
+    m_Key: symptom.Confusion.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409755418634
+    m_Key: symptom.Confusion.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409755418635
+    m_Key: symptom.Confusion.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409755418636
+    m_Key: symptom.Confusion.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409755418637
+    m_Key: symptom.Confusion.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409755418638
+    m_Key: symptom.Disorientation.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409755418639
+    m_Key: symptom.Disorientation.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409759612928
+    m_Key: symptom.Disorientation.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409759612929
+    m_Key: symptom.Disorientation.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409759612930
+    m_Key: symptom.Disorientation.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409759612931
+    m_Key: symptom.SlurredSpeech.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409759612932
+    m_Key: symptom.SlurredSpeech.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409759612933
+    m_Key: symptom.SlurredSpeech.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409759612934
+    m_Key: symptom.SlurredSpeech.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409759612935
+    m_Key: symptom.SlurredSpeech.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409759612936
+    m_Key: symptom.CoordinationProblems.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409759612937
+    m_Key: symptom.CoordinationProblems.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409759612938
+    m_Key: symptom.CoordinationProblems.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409759612939
+    m_Key: symptom.CoordinationProblems.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409759612940
+    m_Key: symptom.CoordinationProblems.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409759612941
+    m_Key: symptom.Apathy.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409759612942
+    m_Key: symptom.Apathy.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409759612943
+    m_Key: symptom.Apathy.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409759612944
+    m_Key: symptom.Apathy.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409759612945
+    m_Key: symptom.Apathy.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409763807232
+    m_Key: symptom.Aggression.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409763807233
+    m_Key: symptom.Aggression.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409763807234
+    m_Key: symptom.Aggression.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409763807235
+    m_Key: symptom.Aggression.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409763807236
+    m_Key: symptom.Aggression.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409763807237
+    m_Key: symptom.ReducedPainResponse.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409763807238
+    m_Key: symptom.ReducedPainResponse.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409763807239
+    m_Key: symptom.ReducedPainResponse.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409763807240
+    m_Key: symptom.ReducedPainResponse.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409768001536
+    m_Key: symptom.ReducedPainResponse.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409768001537
+    m_Key: symptom.ReducedTouchResponse.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409768001538
+    m_Key: symptom.ReducedTouchResponse.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409768001539
+    m_Key: symptom.ReducedTouchResponse.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409768001540
+    m_Key: symptom.ReducedTouchResponse.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409768001541
+    m_Key: symptom.ReducedTouchResponse.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409768001542
+    m_Key: symptom.ReducedTemperatureResponse.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409768001543
+    m_Key: symptom.ReducedTemperatureResponse.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409768001544
+    m_Key: symptom.ReducedTemperatureResponse.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409768001545
+    m_Key: symptom.ReducedTemperatureResponse.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409768001546
+    m_Key: symptom.ReducedTemperatureResponse.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409768001547
+    m_Key: symptom.LossOfSwallowingReflex.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409768001548
+    m_Key: symptom.LossOfSwallowingReflex.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409768001549
+    m_Key: symptom.LossOfSwallowingReflex.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409768001550
+    m_Key: symptom.LossOfSwallowingReflex.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409768001551
+    m_Key: symptom.LossOfSwallowingReflex.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409768001552
+    m_Key: symptom.LossOfSpeech.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409768001553
+    m_Key: symptom.LossOfSpeech.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195840
+    m_Key: symptom.LossOfSpeech.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195841
+    m_Key: symptom.LossOfSpeech.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195842
+    m_Key: symptom.LossOfSpeech.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195843
+    m_Key: symptom.Unresponsive.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195844
+    m_Key: symptom.Unresponsive.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195845
+    m_Key: symptom.Unresponsive.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195846
+    m_Key: symptom.Unresponsive.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195847
+    m_Key: symptom.Unresponsive.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195848
+    m_Key: symptom.Stupor.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195849
+    m_Key: symptom.Stupor.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195850
+    m_Key: symptom.Stupor.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195851
+    m_Key: symptom.Stupor.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195852
+    m_Key: symptom.Stupor.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195853
+    m_Key: symptom.MuscleToneLoss.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195854
+    m_Key: symptom.MuscleToneLoss.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195855
+    m_Key: symptom.MuscleToneLoss.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195856
+    m_Key: symptom.MuscleToneLoss.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195857
+    m_Key: symptom.MuscleToneLoss.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195858
+    m_Key: symptom.LowBloodPressure.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195859
+    m_Key: symptom.LowBloodPressure.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195860
+    m_Key: symptom.LowBloodPressure.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195861
+    m_Key: symptom.LowBloodPressure.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195862
+    m_Key: symptom.LowBloodPressure.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195863
+    m_Key: symptom.SlowBreathing.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195864
+    m_Key: symptom.SlowBreathing.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195865
+    m_Key: symptom.SlowBreathing.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195866
+    m_Key: symptom.SlowBreathing.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409772195867
+    m_Key: symptom.SlowBreathing.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390144
+    m_Key: symptom.LeftArmWeakness.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390145
+    m_Key: symptom.LeftArmWeakness.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390146
+    m_Key: symptom.LeftArmWeakness.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390147
+    m_Key: symptom.LeftArmWeakness.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390148
+    m_Key: symptom.LeftArmWeakness.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390149
+    m_Key: symptom.Pain.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390150
+    m_Key: symptom.Pain.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390151
+    m_Key: symptom.Pain.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390152
+    m_Key: symptom.Pain.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390153
+    m_Key: symptom.Pain.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390154
+    m_Key: symptom.ShortnessOfBreath.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390155
+    m_Key: symptom.ShortnessOfBreath.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390156
+    m_Key: symptom.ShortnessOfBreath.danger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390157
+    m_Key: symptom.ShortnessOfBreath.aid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390158
+    m_Key: symptom.ShortnessOfBreath.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390159
+    m_Key: diagnosis.ExternalBleeding.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390160
+    m_Key: diagnosis.ExternalBleeding.summary
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390161
+    m_Key: diagnosis.ExternalBleeding.steps
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390162
+    m_Key: diagnosis.ExternalBleeding.donot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409776390163
+    m_Key: diagnosis.ExternalBleeding.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584448
+    m_Key: diagnosis.Hemothorax.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584449
+    m_Key: diagnosis.Hemothorax.summary
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584450
+    m_Key: diagnosis.Hemothorax.steps
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584451
+    m_Key: diagnosis.Hemothorax.donot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584452
+    m_Key: diagnosis.Hemothorax.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584453
+    m_Key: diagnosis.IntraAbdominalBleeding.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584454
+    m_Key: diagnosis.IntraAbdominalBleeding.summary
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584455
+    m_Key: diagnosis.IntraAbdominalBleeding.steps
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584456
+    m_Key: diagnosis.IntraAbdominalBleeding.donot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584457
+    m_Key: diagnosis.IntraAbdominalBleeding.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584458
+    m_Key: diagnosis.PericardialTamponade.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584459
+    m_Key: diagnosis.PericardialTamponade.summary
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584460
+    m_Key: diagnosis.PericardialTamponade.steps
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584461
+    m_Key: diagnosis.PericardialTamponade.donot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584462
+    m_Key: diagnosis.PericardialTamponade.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584463
+    m_Key: diagnosis.MyocardialInfarction.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584464
+    m_Key: diagnosis.MyocardialInfarction.summary
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584465
+    m_Key: diagnosis.MyocardialInfarction.steps
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584466
+    m_Key: diagnosis.MyocardialInfarction.donot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584467
+    m_Key: diagnosis.MyocardialInfarction.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584468
+    m_Key: diagnosis.Stroke.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409780584469
+    m_Key: diagnosis.Stroke.summary
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778752
+    m_Key: diagnosis.Stroke.steps
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778753
+    m_Key: diagnosis.Stroke.donot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778754
+    m_Key: diagnosis.Stroke.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778755
+    m_Key: diagnosis.Hypoglycemia.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778756
+    m_Key: diagnosis.Hypoglycemia.summary
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778757
+    m_Key: diagnosis.Hypoglycemia.steps
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778758
+    m_Key: diagnosis.Hypoglycemia.donot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778759
+    m_Key: diagnosis.Hypoglycemia.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778760
+    m_Key: diagnosis.Hyperglycemia.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778761
+    m_Key: diagnosis.Hyperglycemia.summary
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778762
+    m_Key: diagnosis.Hyperglycemia.steps
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778763
+    m_Key: diagnosis.Hyperglycemia.donot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778764
+    m_Key: diagnosis.Fall.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778765
+    m_Key: diagnosis.Fall.summary
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778766
+    m_Key: diagnosis.Fall.steps
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778767
+    m_Key: diagnosis.Fall.donot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778768
+    m_Key: diagnosis.Fall.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778769
+    m_Key: diagnosis.Anaphylaxis.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778770
+    m_Key: diagnosis.Anaphylaxis.summary
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778771
+    m_Key: diagnosis.Anaphylaxis.steps
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409784778772
+    m_Key: diagnosis.Anaphylaxis.donot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973056
+    m_Key: diagnosis.Anaphylaxis.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973057
+    m_Key: diagnosis.MildAllergicReaction.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973058
+    m_Key: diagnosis.MildAllergicReaction.summary
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973059
+    m_Key: diagnosis.MildAllergicReaction.steps
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973060
+    m_Key: diagnosis.MildAllergicReaction.donot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973061
+    m_Key: diagnosis.MildAllergicReaction.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973062
+    m_Key: diagnosis.Hypothermia.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973063
+    m_Key: diagnosis.Hypothermia.summary
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973064
+    m_Key: diagnosis.Hypothermia.steps
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973065
+    m_Key: diagnosis.Hypothermia.donot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973066
+    m_Key: diagnosis.Hypothermia.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973067
+    m_Key: diagnosis.Hyperthermia.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973068
+    m_Key: diagnosis.Hyperthermia.summary
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973069
+    m_Key: diagnosis.Hyperthermia.steps
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973070
+    m_Key: diagnosis.Hyperthermia.donot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973071
+    m_Key: diagnosis.Hyperthermia.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973072
+    m_Key: diagnosis.Dehydration.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973073
+    m_Key: diagnosis.Dehydration.summary
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973074
+    m_Key: diagnosis.Dehydration.steps
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973075
+    m_Key: diagnosis.Dehydration.donot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973076
+    m_Key: diagnosis.Dehydration.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973077
+    m_Key: tip.check_state.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973078
+    m_Key: tip.check_state.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973079
+    m_Key: tip.check_state.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973080
+    m_Key: tip.press_inspect.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409788973081
+    m_Key: tip.press_inspect.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409793167360
+    m_Key: tip.press_inspect.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409793167361
+    m_Key: tip.grandma_diabetes_hint.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409793167362
+    m_Key: tip.grandma_diabetes_hint.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409793167363
+    m_Key: tip.grandma_diabetes_hint.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409793167364
+    m_Key: tip.call_emergency.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409793167365
+    m_Key: tip.call_emergency.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409793167366
+    m_Key: tip.call_emergency.keywords
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409793167367
+    m_Key: tip.disclaimer.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409793167368
+    m_Key: tip.disclaimer.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8409793167369
+    m_Key: tip.disclaimer.keywords
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 6942303870058496107
+  references:
+    version: 2
+    RefIds:
+    - rid: 6942303870058496107
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1795872739188
