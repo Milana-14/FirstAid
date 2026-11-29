@@ -143,6 +143,19 @@ MonoBehaviour:
     m_Key: Prompt_NoRoom
     m_Metadata:
       m_Items: []
+  - m_Id: 1664246043377682
+    m_Key: Prompt_Pour_Right
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1664246043377683
+    m_Key: Prompt_Pour_Left
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1664246043377684
+    m_Key: Prompt_Pour_TwoHands
+    m_Metadata:
+      m_Items: []
+
   - m_Id: 1667688048623616
     m_Key: Hint_CallAmbulance
     m_Metadata:

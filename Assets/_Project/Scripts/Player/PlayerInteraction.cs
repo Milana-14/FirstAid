@@ -1,4 +1,5 @@
 using TMPro;
+using UnityEditor.Animations;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
@@ -31,6 +32,7 @@ public sealed class PlayerInteraction : MonoBehaviour
     [SerializeField] private Color pickUpColor = Color.yellowGreen;
     [SerializeField] private Color readColor = Color.lawnGreen;
     [SerializeField] private Color placeColor = Color.cyan;
+    [SerializeField] private Color pourColor = Color.mediumOrchid;
 
     [Header("Pause Menu")]
     [SerializeField] private GameObject pauseMenu;
@@ -44,7 +46,7 @@ public sealed class PlayerInteraction : MonoBehaviour
     {
         if (rayHolder == null) return;
 
-        if(Keyboard.current.escapeKey.wasPressedThisFrame)
+        if (Keyboard.current.escapeKey.wasPressedThisFrame)
         {
             HandleMenu();
             return;
@@ -58,14 +60,14 @@ public sealed class PlayerInteraction : MonoBehaviour
 
     private void HandleTarget(RaycastHit hit)
     {
-        IInteractionHintProvider hintProvider = hit.transform.GetComponent<IInteractionHintProvider>() 
+        IInteractionHintProvider hintProvider = hit.transform.GetComponent<IInteractionHintProvider>()
                                                 ?? hit.transform.GetComponentInParent<IInteractionHintProvider>();
 
         if (hintProvider != null && !string.IsNullOrEmpty(hintProvider.HintKey))
         {
             ShowPrompt(hintProvider.HintKey);
         }
-        
+
         InteractableObjects interactable = hit.transform.GetComponent<InteractableObjects>();
         bool isReadable = hit.transform.GetComponent<Read>() != null;
 
@@ -110,14 +112,105 @@ public sealed class PlayerInteraction : MonoBehaviour
             return;
         }
 
+        PourLiquid pourLiquid = FindPourLiquid(hit.transform);
+
+        if (pourLiquid != null)
+        {
+            HandlePourLiquid(pourLiquid);
+            return;
+        }
+
         HidePrompt();
         SetPointerColor(Color.white);
+    }
+
+    private void HandlePourLiquid(PourLiquid pourLiquid)
+    {
+        if (pourLiquid == null) return;
+
+        bool rightCanPour = TryGetLiquidHolder(rightHeldObject, out _);
+        bool leftCanPour = TryGetLiquidHolder(leftHeldObject, out _);
+
+        if (!rightCanPour && !leftCanPour)
+        {
+            SetPointerColor(Color.white);
+
+            IInteractionHintProvider hint = pourLiquid.GetComponent<IInteractionHintProvider>();
+
+            if (hint != null && !string.IsNullOrEmpty(hint.HintKey)) ShowPrompt(hint.HintKey);
+            else HidePrompt();
+
+            return;
+        }
+
+        SetPointerColor(pourColor);
+
+        if (rightCanPour && leftCanPour)
+        {
+            ShowPrompt("Prompt_Pour_TwoHands");
+
+            if (Keyboard.current.eKey.wasPressedThisFrame)
+                PourLiquidIntoHeldObject(pourLiquid, Hand.Right);
+
+            if (Keyboard.current.qKey.wasPressedThisFrame)
+                PourLiquidIntoHeldObject(pourLiquid, Hand.Left);
+
+            return;
+        }
+
+        if (rightCanPour)
+        {
+            ShowPrompt("Prompt_Pour_Right");
+
+            if (Keyboard.current.eKey.wasPressedThisFrame)
+                PourLiquidIntoHeldObject(pourLiquid, Hand.Right);
+
+            return;
+        }
+
+        ShowPrompt("Prompt_Pour_Left");
+
+        if (Keyboard.current.qKey.wasPressedThisFrame)
+            PourLiquidIntoHeldObject(pourLiquid, Hand.Left);
+    }
+
+    private void PourLiquidIntoHeldObject(PourLiquid pourLiquid, Hand hand)
+    {
+        Transform heldObject = GetHeldObject(hand);
+
+        if (!TryGetLiquidHolder(heldObject, out LiquidHolder liquidHolder)) return;
+
+        pourLiquid.Pour(liquidHolder.HolderTransform);
+    }
+
+    private PourLiquid FindPourLiquid(Transform hitTransform)
+    {
+        if (hitTransform == null) return null;
+
+        PourLiquid pourLiquid = hitTransform.GetComponentInParent<PourLiquid>(true);
+
+        if (pourLiquid != null) return pourLiquid;
+
+        return hitTransform.GetComponentInChildren<PourLiquid>(true);
+    }
+
+    private bool TryGetLiquidHolder(Transform heldObject, out LiquidHolder liquidHolder)
+    {
+        liquidHolder = null;
+
+        if (heldObject == null) return false;
+
+        liquidHolder = heldObject.GetComponent<LiquidHolder>();
+
+        if (liquidHolder == null) liquidHolder = heldObject.GetComponentInChildren<LiquidHolder>(true);
+
+        return liquidHolder != null;
     }
 
     private void HandleInteractable(InteractableObjects interactable, string customPromptKey = null)
     {
         SetPointerColor(interactColor);
-        
+
         string promptToKey = !string.IsNullOrEmpty(customPromptKey) ? customPromptKey : "Prompt_Interact";
         ShowPrompt(promptToKey);
 

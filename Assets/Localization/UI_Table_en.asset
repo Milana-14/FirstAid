@@ -137,6 +137,18 @@ MonoBehaviour:
     m_Metadata:
       m_Items:
       - rid: 6942303627376591080
+  - m_Id: 1664246043377682
+    m_Localized: Press E to pour into the right hand
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1664246043377683
+    m_Localized: Press Q to pour into the left hand
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1664246043377684
+    m_Localized: Press E or Q to pour
+    m_Metadata:
+      m_Items: []
   - m_Id: 1667688048623616
     m_Localized: Press E to call 112
     m_Metadata:

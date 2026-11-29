@@ -7,13 +7,12 @@ public sealed class PickUp : MonoBehaviour
     [SerializeField] private float smoothSpeed = 8f;
     [SerializeField] private Vector3 pickupLocalPosition;
 
-    private string DefaultParentName = "Player";
+    private const string DefaultParentName = "Player";
 
-    private Vector3 initialScale;
+    private Vector3 initialWorldScale;
     private Quaternion initialRotation;
     private Collider col;
     private Rigidbody rb;
-
     private PlaceableObj po;
     private PlaceDown placeDown;
 
@@ -21,7 +20,7 @@ public sealed class PickUp : MonoBehaviour
 
     private void Awake()
     {
-        initialScale = transform.localScale;
+        initialWorldScale = transform.lossyScale;
         initialRotation = transform.rotation;
 
         col = GetComponent<Collider>();
@@ -41,8 +40,8 @@ public sealed class PickUp : MonoBehaviour
         if (!IsPickedUp) return;
 
         transform.localPosition = Vector3.Lerp(transform.localPosition, pickupLocalPosition, smoothSpeed * Time.deltaTime);
-        Vector3 parentScale = parent.lossyScale;
-        transform.localScale = new Vector3(initialScale.x / parentScale.x, initialScale.y / parentScale.y, initialScale.z / parentScale.z);
+        transform.rotation = initialRotation;
+        ApplyHeldWorldScale();
     }
 
     public void PickUpObject()
@@ -56,13 +55,9 @@ public sealed class PickUp : MonoBehaviour
         if (rb != null) rb.isKinematic = true;
 
         transform.SetParent(parent, false);
-        if (po == null)
-        {
-            transform.localRotation = Quaternion.identity;
-        }
-        Vector3 parentScale = parent.lossyScale;
-
-        transform.localScale = new Vector3(initialScale.x / parentScale.x, initialScale.y / parentScale.y, initialScale.z / parentScale.z);
+        transform.rotation = initialRotation;
+        transform.localPosition = pickupLocalPosition;
+        ApplyHeldWorldScale();
     }
 
     public void Drop()
@@ -75,7 +70,7 @@ public sealed class PickUp : MonoBehaviour
         transform.SetParent(null, true);
         transform.position = worldPosition;
         transform.rotation = initialRotation;
-        transform.localScale = initialScale;
+        transform.localScale = initialWorldScale;
 
         if (rb != null)
         {
@@ -86,6 +81,17 @@ public sealed class PickUp : MonoBehaviour
 
         if (col != null) col.enabled = true;
         Physics.SyncTransforms();
+    }
+
+    private void ApplyHeldWorldScale()
+    {
+        if (parent == null) return;
+
+        Vector3 parentScale = parent.lossyScale;
+        transform.localScale = new Vector3(
+            initialWorldScale.x / parentScale.x,
+            initialWorldScale.y / parentScale.y,
+            initialWorldScale.z / parentScale.z);
     }
 
     public void SetPickupPosition(Vector3 position)

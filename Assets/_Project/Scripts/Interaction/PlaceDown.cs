@@ -2,6 +2,7 @@ using UnityEngine;
 
 [RequireComponent(typeof(PickUp))]
 [RequireComponent(typeof(Rigidbody))]
+
 public sealed class PlaceDown : MonoBehaviour
 {
     private PickUp pickUp;

@@ -7,6 +7,7 @@ TagManager:
   - Patient
   - NPC
   - Placeable
+  - Pourable
   layers:
   - Default
   - TransparentFX
